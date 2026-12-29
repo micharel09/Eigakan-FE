@@ -14,7 +14,7 @@ Eigakan is a movie streaming platform built as a graduation project at FPT Unive
 
 - Viewers can search and filter movies, manage a profile and watchlist, and leave reviews and ratings.
 - Publishers use the [upload form](src/pages/Publisher/Movie/UploadFormPublisher.jsx) to add movie content.
-- Advertisers use the [ad management screen](src/pages/Advertiser/AdsManagement/AdsManagement.jsx) to manage campaigns.
+- Advertisers use the [media management screen](src/pages/Advertiser/MediaManagement/MediaManagement.jsx) to review their advertising assets. The [router](src/routers/routes.jsx) restricts this screen to advertiser accounts.
 
 ## Run the frontend
 
